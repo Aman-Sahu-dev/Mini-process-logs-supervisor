@@ -15,8 +15,8 @@ pub struct Args {
     #[arg(long, default_value = "10s")]
     timeout: Timeout,
 
-    #[arg(long)]
-    cpu: Option<String>,
+    #[arg(short = 'c', long)]
+    max_cpu: Option<String>,
 }
 
 #[derive(Clone, Debug, Copy)]

@@ -1,6 +1,6 @@
 mod command;
-mod configuration;
-mod file_system;
+mod policy;
+mod supervisor;
 fn main() {
     println!("Hello, world!");
 }
